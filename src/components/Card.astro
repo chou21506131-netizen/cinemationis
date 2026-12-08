@@ -26,6 +26,11 @@ const noteClass = noteNum >= 16 ? 'note--high'
   : noteNum >= 12 ? 'note--mid'
   : noteNum >= 8 ? 'note--low'
   : 'note--bad';
+
+// Genres visibles sur la carte ; les autres sont accessibles via la pastille « +N »
+const MAX_VISIBLE_GENRES = 2;
+const visibleGenres = genres.slice(0, MAX_VISIBLE_GENRES);
+const hiddenCount = genres.length - MAX_VISIBLE_GENRES;
 ---
 
 <a href={href} class="card"
@@ -53,9 +58,15 @@ const noteClass = noteNum >= 16 ? 'note--high'
   <div class="card-info">
     <div class="card-titre">{titre}</div>
     <div class="card-sub">
-      <span>{annee}</span>
-      {genres.length > 0 && <span class="card-genres">{genres.slice(0, 2).join(' · ')}</span>}
+      <span class="card-year">{annee}</span>
+      {genres.length > 0 && <span class="card-genres">{visibleGenres.join(' · ')}</span>}
+      {hiddenCount > 0 && <span class="card-more">+{hiddenCount}</span>}
     </div>
+    {hiddenCount > 0 && (
+      <div class="card-genres-full">
+        {genres.map(g => <span class="tag">{g}</span>)}
+      </div>
+    )}
   </div>
 </a>
 
@@ -133,6 +144,7 @@ const noteClass = noteNum >= 16 ? 'note--high'
 
   /* Info sous l'image */
   .card-info {
+    position: relative; /* ancre le panneau des genres */
     padding: 0.6rem 0.75rem 0.75rem;
   }
   .card-titre {
@@ -146,7 +158,83 @@ const noteClass = noteNum >= 16 ? 'note--high'
     font-size: 0.78rem;
     color: var(--text-muted);
     display: flex;
+    align-items: center;
     gap: 0.5rem;
   }
-  .card-genres { opacity: 0.7; }
+    .card-year { flex-shrink: 0; }
+  .card-genres {
+    opacity: 0.7;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+.card-more {
+    flex-shrink: 0;
+    padding: 0 0.45rem;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--bg-hover);
+    font-size: 0.7rem;
+    line-height: 1.5;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+  .card-more:hover { border-color: var(--accent-2); color: var(--text); }
+
+  /* Panneau avec tous les genres, superposé au bas de l'affiche */
+  .card-genres-full {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    padding: 0.6rem 0.75rem;
+    background: rgba(13, 13, 13, 0.92);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: opacity 0.2s, transform 0.2s, visibility 0.2s;
+    z-index: 3;
+  }
+  .card-genres-full .tag { font-size: 0.7rem; padding: 0.1rem 0.45rem; }
+
+  /* Ouvert par appui (mobile/tablette) */
+  .card.genres-open .card-genres-full {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  /* Ouvert par survol (uniquement les appareils qui ont un vrai survol) */
+  @media (hover: hover) {
+    .card-info:hover .card-genres-full {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+    }
+  }
+  /* Cible tactile plus confortable */
+  @media (max-width: 768px) {
+    .card-more { padding: 0.15rem 0.6rem; font-size: 0.75rem; }
+  }
 </style>
+
+
+<script>
+  // Mobile / tablette : un appui sur « +N » déplie la liste complète des genres
+  document.addEventListener('click', (e) => {
+    const toggle = (e.target as HTMLElement).closest('.card-more');
+
+    // Referme les autres cartes dépliées
+    document.querySelectorAll('.card.genres-open').forEach(card => {
+      if (!toggle || !card.contains(toggle)) card.classList.remove('genres-open');
+    });
+
+    if (toggle) {
+      e.preventDefault(); // la carte est un lien : on évite la navigation
+      toggle.closest('.card')?.classList.toggle('genres-open');
+    }
+  });
+</script>
