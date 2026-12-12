@@ -28,7 +28,7 @@ date_modification: 2026-12-12
 
 ## Résumé
 
-Sorano est un étudiant discret qui avant tout à ne pas faire de vagues. Un soir, son ami le traine dans une soirée où ils vont faire la rencontre de deux filles inscrites à la même université. L'une d'elle, Fuyutsuki, est atteinte de cécité. Sorano et elle partageant certains cours, le jeune garçon va se charger de faciliter son quotidien.
+Sorano est un étudiant discret qui cherche avant tout à ne pas faire de vagues. Un soir, son ami le traine dans une soirée où ils vont faire la rencontre de deux filles inscrites à la même université. L'une d'elle, Fuyutsuki, est atteinte de cécité. Sorano et elle partageant certains cours, le jeune garçon va se charger de faciliter son quotidien.
 
 ---
 
