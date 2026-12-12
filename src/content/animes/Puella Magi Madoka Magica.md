@@ -4,7 +4,7 @@ annee: 2011
 type: série et film
 saisons: 1
 episodes: 12
-films: 4
+films: 2
 note: 19/20
 recommandation: A voir
 statut: En cours
@@ -25,7 +25,7 @@ date_ajout: 2022-02-12
 videos: []
 score_mal: 8.45
 mal_id: 9756
-date_modification: 2026-12-08
+date_modification: 2026-12-12
 ---
 
 ## Résumé
@@ -56,7 +56,7 @@ Je me permets une très brève mise à jour, après avoir vu environ 170 autres 
 
 ### Film La Nuit de Walpurguis : Ressuscitée
 
-Je suis sincèrement désolé... tu n'es plus mon numéro 1, que ce soit toi, animé, ou toi, Akemi. J'osais pas trop me l'avouer après avoir découert [[Chainsaw Man]], mais après avoir vu ce film hier au cinéma, je ne peux plus le cacher.
+Je suis sincèrement désolé... tu n'es plus mon numéro 1, que ce soit toi, animé, ou toi, Akemi. J'osais pas trop me l'avouer après avoir découvert [[Chainsaw Man]], mais après avoir vu ce film hier au cinéma, je ne peux plus le cacher.
 
 C'est pas terrible terrible.
 
@@ -66,13 +66,13 @@ C'est pas terrible terrible.
 
 Autant c'était le cas PAR MOMENTS dans la saison et Rébellion, mais uniquement à l'occasion et en plus c'était justifié. Là, non. Je pense que les gars ont fait volontairement ce choix, mais je marche pas : ça perd l'identité de ce qui rend la série incroyable. Transition avec le point suivant.
 
-Deuxième point : l'identité de l'œuvre. Adieu les moments un peu dérangeants, très lents, calmes, avec des pointes ultra sombres, parfois des plans en dehors du temps pour provoquer un effet de fou sur une expression d'un personnage ou une intervention.... ici : zladopjfzebvzne. Il se passe toujours quelque chose à l'image, pas moyen de profiter de ce qu'il se passe.
+**Deuxième point** : l'identité de l'œuvre. Adieu les moments un peu dérangeants, très lents, calmes, avec des pointes ultra sombres, parfois des plans en dehors du temps pour provoquer un effet de fou sur une expression d'un personnage ou une intervention.... ici : zladopjfzebvzne. Il se passe toujours quelque chose à l'image, pas moyen de profiter de ce qu'il se passe.
 
 Le pire ? On reconnait pas non plus les personnages. Madoka, Sayaka et ses potes deviennent secondaires, on peut les mettre de côté. Homura ? Elle est beaucoup trop présente, et c'est devenu une magi comme les autres, avec un RIP sur son côté flegmatique, mystérieux, froide. Là elle a pas beaucoup de saveur et aucun contrôle sur ce qu'il se passe. 
 
-Troisième point (pour la route, mais j'en ai plein d'autres) : L'histoire tenue par un bout de ficelle et du scotch. On sent tellement la bidouille en mode "comment kon raccorde le film avec ce qui existe ?" : y a des explications qui sortent du cul, mais vraiment du fin fond du trou de balle raclé avec une truelle. 
+**Troisième point** (pour la route, mais j'en ai plein d'autres) : L'histoire tenue par un bout de ficelle et du scotch. On sent tellement la bidouille en mode "comment kon raccorde le film avec ce qui existe ?" : y a des explications qui sortent du cul, mais vraiment du fin fond du trou de balle raclé avec une truelle. 
 
-En bref : je suis vachement déçu du choix (j'espère que c'est volontaire) fait pour ce film. 
+En bref : je suis vachement déçu du choix (j'espère que c'est volontaire) fait pour ce film. Tu perds ton 20/20.
 
 
 
