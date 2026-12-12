@@ -3,7 +3,7 @@ titre: Love Unseen Beneath the Clear Night Sky
 titre_mal:
 annee: 2026
 type: série
-saisons: 1
+saisons: 0
 episodes: 12
 films:
 note: 14/20
@@ -44,6 +44,6 @@ C'est juste une romance merdique avec comme "originalité" d'avoir un des persos
 
 La note et le "pas mal" s'expliquent uniquement parce que c'est simple à regarder, c'est court, et le dernier épisode fonctionne. 
 
-En fait, c'est comme [[Je veux manger ton pancréas]] et [[Your Lie in April]] mais sans le côté bien.
+En fait, c'est comme [[Your Lie in April]] et  [[Je veux manger ton pancréas]] mais sans le côté bien.
 
 ---
