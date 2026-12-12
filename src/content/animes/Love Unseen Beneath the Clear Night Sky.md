@@ -7,7 +7,7 @@ saisons: 0
 episodes: 12
 films:
 note: 14/20
-recommandation: Pas mal
+recommandation: Bof
 statut: Terminé
 suite:
 raquequit:
@@ -23,7 +23,7 @@ image: /images/animes/Love_unseen_beneath_the_clear_night_sky.jpg
 date_ajout: 2026-12-12
 score_mal:
 mal_id:
-date_modification: 2026-12-12
+date_modification: 2026-12-13
 ---
 
 ## Résumé
