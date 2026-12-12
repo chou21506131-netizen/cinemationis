@@ -34,6 +34,8 @@ Sorano est un étudiant discret qui avant tout à ne pas faire de vagues. Un soi
 
 ## Commentaire
 
+Disclaimer : c'est le 200<sup>ème</sup> animé que je regarde. J'ai pas choisi le meilleur pour fêter ça.
+
 Le dernier épisode est plutôt cool, même s'il est un peu mauvais quand même, et tout le reste est très très TRES random.
 
 J'ai vraiment pas envie de m'étaler dessus : les dialogues sont vraiment pas terribles (quand ils sont pas parfaitement débiles), la qualité d'animation est fade et les doublages transpirent rien, à part les rires forcés nuls que même moi je ferais mieux.
